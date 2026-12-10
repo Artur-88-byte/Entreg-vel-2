@@ -1,5 +1,3 @@
-import { useState } from 'react'
-
 const variants = {
   success: { title: 'Tudo certo!', styles: 'border-emerald-400/30 bg-emerald-400/10 text-emerald-200', icon: '✓' },
   error: { title: 'Algo deu errado', styles: 'border-rose-400/30 bg-rose-400/10 text-rose-200', icon: '!' },
